@@ -6,7 +6,7 @@
   const PALETTE = ['#D01012', '#F57C00', '#0055BF', '#237841', '#7B1FA2', '#00838F', '#C2185B', '#5D4037', '#3949AB'];
   const PINYIN = {
     '城市': 'city', '机械组': 'technic', 'Technic': 'technic', '太空': 'space', '创意百变': 'creator',
-    '幻影忍者': 'ninjago', '得宝': 'duplo', 'Icons': 'icons', '哈利波特': 'harrypotter',
+    '幻影忍者': 'ninjago', '得宝': 'duplo', 'Icons': 'icons', 'ART': 'art', '哈利波特': 'harrypotter',
     '星球大战': 'starwars', '迪士尼': 'disney', '建筑': 'architecture'
   };
 
