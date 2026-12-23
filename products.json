@@ -58,5 +58,17 @@
     "series": "Icons",
     "price": 1199,
     "description": "编号 11392，1837 颗粒，18+；含沙虫、两架扑翼机、地面载具与保罗人仔"
+  },
+  {
+    "id": "p-20261223-014",
+    "image": "images/botanicals-20261223-014.jpg",
+    "gallery": [
+      "images/botanicals-20261223-014-2.jpg",
+      "images/botanicals-20261223-014-3.jpg"
+    ],
+    "name": "11515 芍药花束",
+    "series": "Botanicals",
+    "price": 449,
+    "description": "编号 11515，633 颗粒，18+；5 朵芍药含半开花苞与白色小花点缀，高约 38 cm，不含花瓶"
   }
 ]
