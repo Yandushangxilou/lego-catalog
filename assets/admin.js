@@ -454,6 +454,42 @@
     }
   });
 
+  $('btnSyncImages').addEventListener('click', async () => {
+    if (!hasConfig()) { setStatus(els.syncStatus, '请先填写用户名、仓库名和 Token', 'err'); return; }
+    const hostParams = new URLSearchParams(window.location.search);
+    hostParams.delete('t');
+    const suffix = hostParams.toString() ? '?' + hostParams.toString() : '';
+    const paths = Array.from(new Set(products.flatMap(p => [p.image].concat(Array.isArray(p.gallery) ? p.gallery : []))
+      .filter(Boolean)
+      .map(src => String(src).trim().replace(/^\.?\//, ''))
+      .filter(rel => /^images\//i.test(rel) && !/^(https?:|data:)/i.test(rel))));
+    if (!paths.length) { setStatus(els.syncStatus, '当前产品列表没有需要同步的本地图片', 'err'); return; }
+    const btn = $('btnSyncImages');
+    btn.disabled = true;
+    let uploaded = 0, existed = 0;
+    try {
+      for (let i = 0; i < paths.length; i++) {
+        const rel = paths[i];
+        setStatus(els.syncStatus, '正在同步图片 ' + (i + 1) + '/' + paths.length + '：' + rel + '…');
+        let sha = null;
+        try { sha = await getFileSha(rel); } catch (e) { if (!/Not Found/i.test(e.message)) throw e; }
+        if (sha) { existed++; continue; }
+        const resp = await fetch(rel + suffix, { cache: 'no-store' });
+        if (!resp.ok) throw new Error('读取图片 ' + rel + ' 失败（HTTP ' + resp.status + '），请确认当前后台与产品图册来自同一站点');
+        const b64 = await fileToBase64(await resp.blob());
+        await putFile(rel, b64, '上传产品图片 ' + rel);
+        uploaded++;
+      }
+      setStatus(els.syncStatus, '图片同步完成：新上传 ' + uploaded + ' 张，仓库已有 ' + existed + ' 张；接着点「提交并发布」更新 products.json 即可', 'ok');
+      toast('已同步 ' + uploaded + ' 张图片到 GitHub');
+    } catch (e) {
+      setStatus(els.syncStatus, '图片同步失败：' + e.message + '（请检查 Token 的 Contents 读写权限）', 'err');
+      toast('图片同步失败：' + e.message, true);
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
   $('btnExport').addEventListener('click', downloadJson);
   $('btnImport').addEventListener('click', () => els.importFile.click());
   els.importFile.addEventListener('change', async () => {
