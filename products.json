@@ -22,5 +22,17 @@
     "series": "ART",
     "price": 1699,
     "description": "编号 31222，2905 颗粒，18+；三幅画可组合挂墙展示，配展示盒与收藏卡片"
+  },
+  {
+    "id": "p-20261223-011",
+    "image": "images/icons-20261223-011.jpg",
+    "gallery": [
+      "images/icons-20261223-011-2.jpg",
+      "images/icons-20261223-011-3.jpg"
+    ],
+    "name": "11394 法国斗牛犬",
+    "series": "Icons",
+    "price": 999,
+    "description": "编号 11394，1417 颗粒，18+；头耳与四肢可动，配红色项圈和爪印铭牌，可摆站立或坐姿"
   }
 ]
