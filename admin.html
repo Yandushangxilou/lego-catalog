@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1E293B">
+  <title>乐高新品图册 · 管理后台</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+  <header class="topbar admin-head">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div>
+          <h1>管理后台</h1>
+          <p>维护 products.json · 一键同步到线上图册</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-ghost-light btn-sm" href="index.html">查看前台图册</a>
+        <a class="btn btn-ghost-light btn-sm" href="操作说明.md">操作说明</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel sync-box">
+      <details id="syncDetails">
+        <summary>GitHub 同步发布设置（配置后可直接在线编辑并一键上线）</summary>
+        <div class="sync-grid" style="margin-top:14px">
+          <div class="field">
+            <label for="cfgOwner">GitHub 用户名 / 组织</label>
+            <input type="text" id="cfgOwner" placeholder="例如 your-name" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="cfgRepo">仓库名</label>
+            <input type="text" id="cfgRepo" placeholder="例如 lego-catalog" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="cfgBranch">分支</label>
+            <input type="text" id="cfgBranch" value="main" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="cfgToken">Personal Access Token</label>
+            <input type="password" id="cfgToken" placeholder="ghp_...（仅存本机浏览器）" autocomplete="off">
+          </div>
+        </div>
+        <div class="toolbar" style="margin-top:4px;margin-bottom:0">
+          <button class="btn btn-sm btn-blue" id="btnSaveCfg">保存配置</button>
+          <button class="btn btn-sm" id="btnTestCfg">测试连接</button>
+          <button class="btn btn-sm" id="btnPullRemote">从线上拉取 products.json</button>
+          <span class="hint" style="margin:0">Token 只需 Contents 读写权限，仅保存在你当前浏览器，不会写入 products.json 或分享给访客。</span>
+        </div>
+        <div class="status-line" id="syncStatus"></div>
+      </details>
+    </section>
+
+    <div class="admin-layout">
+      <section class="panel">
+        <h2><span id="formTitle">录入新品</span><button class="btn btn-sm" id="btnCancelEdit" style="display:none">取消编辑</button></h2>
+        <form id="productForm" autocomplete="off">
+          <div class="field">
+            <label>产品 ID</label>
+            <input type="text" id="fId" disabled value="保存时自动生成唯一 ID">
+          </div>
+          <div class="field">
+            <label for="fName">产品名称 <span>*</span></label>
+            <input type="text" id="fName" placeholder="例如 城市系列 消防救援车" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="fSeries">系列 <span>*</span></label>
+              <input type="text" id="fSeries" list="seriesList" placeholder="例如 城市" required>
+              <datalist id="seriesList"></datalist>
+            </div>
+            <div class="field">
+              <label for="fPrice">价格（人民币）<span>*</span></label>
+              <input type="number" id="fPrice" min="0" step="0.01" placeholder="299" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fImage">产品图片（文件名或 URL）<span>*</span></label>
+            <input type="text" id="fImage" placeholder="images/city-20261223-001.jpg 或 https://...">
+            <div class="hint">文件名按规范存放在 images/ 目录；也可直接填外链 URL。</div>
+          </div>
+          <div class="field">
+            <label for="fImageFile">选择本地图片（自动规范命名）</label>
+            <input type="file" id="fImageFile" accept="image/*">
+            <div class="hint" id="imageFileHint">选择后自动生成 images/系列-日期-序号.扩展名，配置 GitHub 同步后可一键上传。</div>
+          </div>
+          <div class="field">
+            <label for="fReleaseDate">上市日期（可选）</label>
+            <input type="date" id="fReleaseDate">
+          </div>
+          <div class="field">
+            <label for="fDescription">简短描述（可选）</label>
+            <textarea id="fDescription" placeholder="一句话亮点，例如：含可伸缩云梯与消防员人仔"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="btnSaveProduct">保存产品</button>
+            <button type="reset" class="btn" id="btnResetForm">清空</button>
+          </div>
+          <div class="status-line" id="formStatus"></div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>
+          <span>产品列表</span>
+          <span class="stats" id="stats"></span>
+        </h2>
+        <div class="toolbar">
+          <button class="btn btn-sm btn-primary" id="btnPublish">提交并发布到线上</button>
+          <button class="btn btn-sm" id="btnExport">导出 JSON 备份</button>
+          <button class="btn btn-sm" id="btnImport">导入 JSON</button>
+          <input type="file" id="importFile" accept=".json,application/json" hidden>
+          <span class="spacer"></span>
+          <input type="text" id="searchInput" placeholder="搜索名称 / 系列" style="width:170px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px;outline:none">
+        </div>
+        <div class="status-line" id="publishStatus"></div>
+        <div class="table-scroll" style="margin-top:10px">
+          <table class="admin-table">
+            <thead>
+              <tr><th>图片</th><th>名称</th><th>系列</th><th>价格</th><th>上市日期</th><th>操作</th></tr>
+            </thead>
+            <tbody id="adminTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">所有产品数据统一保存在 <strong>products.json</strong> · <a href="index.html">返回图册</a></footer>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="assets/admin.js"></script>
+</body>
+</html>

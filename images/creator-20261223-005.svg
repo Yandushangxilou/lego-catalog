@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF5EC"/><stop offset="1" stop-color="#EADCC8"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="498" rx="220" ry="22" fill="#A89478" opacity=".35"/>
+  <!-- tower body -->
+  <rect x="295" y="200" width="210" height="290" rx="6" fill="#D7B98E"/>
+  <rect x="275" y="465" width="250" height="28" rx="5" fill="#9C7B54"/>
+  <!-- stone bands -->
+  <g fill="#C4A276"><rect x="295" y="260" width="210" height="14"/><rect x="295" y="340" width="210" height="14"/><rect x="295" y="420" width="210" height="14"/></g>
+  <!-- roof -->
+  <path d="M270 200 L400 95 L530 200 Z" fill="#6A4C93"/>
+  <path d="M300 200 L400 125 L500 200 Z" fill="#7D5BA6"/>
+  <!-- clock -->
+  <circle cx="400" cy="298" r="48" fill="#FFFDF7" stroke="#8D6E63" stroke-width="8"/>
+  <line x1="400" y1="298" x2="400" y2="268" stroke="#3E2723" stroke-width="6" stroke-linecap="round"/>
+  <line x1="400" y1="298" x2="424" y2="310" stroke="#3E2723" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="400" cy="298" r="6" fill="#D01012"/>
+  <!-- arched door -->
+  <path d="M365 493 L365 440 A35 35 0 0 1 435 440 L435 493 Z" fill="#5D4037"/>
+  <!-- windows -->
+  <rect x="325" y="368" width="32" height="42" rx="14" fill="#81D4FA"/>
+  <rect x="443" y="368" width="32" height="42" rx="14" fill="#81D4FA"/>
+  <!-- flag -->
+  <line x1="400" y1="95" x2="400" y2="55" stroke="#5D4037" stroke-width="5"/>
+  <path d="M400 55 L448 68 L400 82 Z" fill="#FFC700"/>
+  <!-- studs -->
+  <g fill="#E6CBA5"><circle cx="320" cy="188" r="7"/><circle cx="360" cy="188" r="7"/><circle cx="440" cy="188" r="7"/><circle cx="480" cy="188" r="7"/></g>
+</svg>

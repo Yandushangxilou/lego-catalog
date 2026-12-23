@@ -1,0 +1,74 @@
+[
+  {
+    "id": "p-20261223-001",
+    "image": "images/city-20261223-001.svg",
+    "name": "城市系列 消防救援车",
+    "series": "城市",
+    "price": 199,
+    "releaseDate": "2026-11-01",
+    "description": "带可伸缩云梯与消防员人仔，适合 6 岁以上"
+  },
+  {
+    "id": "p-20261223-002",
+    "image": "images/city-20261223-002.svg",
+    "name": "城市系列 街角咖啡馆",
+    "series": "城市",
+    "price": 349,
+    "releaseDate": "2026-11-15",
+    "description": "含吧台、露天座位与双色遮阳棚，可拼接街景"
+  },
+  {
+    "id": "p-20261223-003",
+    "image": "images/technic-20261223-003.svg",
+    "name": "机械组 越野拉力赛车",
+    "series": "机械组",
+    "price": 899,
+    "releaseDate": "2026-12-01",
+    "description": "四轮独立悬挂与活塞发动机联动，拼搭体验硬核"
+  },
+  {
+    "id": "p-20261223-004",
+    "image": "images/space-20261223-004.svg",
+    "name": "太空系列 月球科研基地",
+    "series": "太空",
+    "price": 699,
+    "releaseDate": "2026-12-05",
+    "description": "可开合气闸舱与可旋转太阳能板，含宇航员人仔"
+  },
+  {
+    "id": "p-20261223-005",
+    "image": "images/creator-20261223-005.svg",
+    "name": "创意百变 中世纪钟楼",
+    "series": "创意百变",
+    "price": 429,
+    "releaseDate": "2026-10-20",
+    "description": "三合一拼搭：钟楼 / 魔法塔 / 码头仓库"
+  },
+  {
+    "id": "p-20261223-006",
+    "image": "images/ninjago-20261223-006.svg",
+    "name": "幻影忍者 青龙神兽",
+    "series": "幻影忍者",
+    "price": 1299,
+    "releaseDate": "2026-12-10",
+    "description": "可动翼展与忍者驾驶舱，含 4 个人仔"
+  },
+  {
+    "id": "p-20261223-007",
+    "image": "images/duplo-20261223-007.svg",
+    "name": "得宝 快乐动物园",
+    "series": "得宝",
+    "price": 129,
+    "releaseDate": "2026-09-01",
+    "description": "大颗粒易抓握，含长颈鹿、小象与饲养员"
+  },
+  {
+    "id": "p-20261223-008",
+    "image": "images/icons-20261223-008.svg",
+    "name": "Icons 复古街机",
+    "series": "Icons",
+    "price": 1699,
+    "releaseDate": "2026-12-18",
+    "description": "可投币旋钮与可更换游戏卡带，成人收藏向"
+  }
+]

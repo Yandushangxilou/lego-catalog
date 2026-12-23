@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9F0"/><stop offset="1" stop-color="#F4E9D8"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="480" rx="290" ry="24" fill="#BBA98E" opacity=".3"/>
+  <!-- building -->
+  <rect x="190" y="180" width="420" height="280" rx="8" fill="#F4C77B"/>
+  <rect x="190" y="180" width="420" height="26" rx="6" fill="#C98A4B"/>
+  <!-- awning -->
+  <g><path d="M170 300 L630 300 L610 350 L190 350 Z" fill="#E63946"/><path d="M230 300 L270 300 L264 350 L224 350 Z M330 300 L370 300 L366 350 L326 350 Z M430 300 L470 300 L468 350 L428 350 Z M530 300 L570 300 L570 350 L530 350 Z" fill="#FFF8F0"/></g>
+  <!-- windows -->
+  <rect x="220" y="210" width="110" height="72" rx="6" fill="#BFE3FF" stroke="#FFFFFF" stroke-width="6"/>
+  <rect x="470" y="210" width="110" height="72" rx="6" fill="#BFE3FF" stroke="#FFFFFF" stroke-width="6"/>
+  <!-- door -->
+  <rect x="360" y="360" width="80" height="100" rx="5" fill="#6D4C41"/>
+  <rect x="375" y="375" width="50" height="50" rx="3" fill="#BFE3FF"/>
+  <!-- shop windows -->
+  <rect x="220" y="370" width="110" height="74" rx="5" fill="#D8EFFE" stroke="#FFFFFF" stroke-width="5"/>
+  <rect x="470" y="370" width="110" height="74" rx="5" fill="#D8EFFE" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- tables -->
+  <rect x="120" y="420" width="70" height="12" rx="4" fill="#8D6E63"/><rect x="145" y="432" width="20" height="44" fill="#6D4C41"/>
+  <rect x="610" y="420" width="70" height="12" rx="4" fill="#8D6E63"/><rect x="635" y="432" width="20" height="44" fill="#6D4C41"/>
+  <!-- sidewalk -->
+  <rect x="100" y="460" width="600" height="22" rx="6" fill="#D7CCC8"/>
+  <g fill="#FFE082"><circle cx="220" cy="172" r="8"/><circle cx="260" cy="172" r="8"/><circle cx="300" cy="172" r="8"/><circle cx="500" cy="172" r="8"/><circle cx="540" cy="172" r="8"/><circle cx="580" cy="172" r="8"/></g>
+</svg>

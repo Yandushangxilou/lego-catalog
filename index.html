@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#D01012">
+  <title>乐高新品线上图册</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div>
+          <h1>乐高新品线上图册</h1>
+          <p>按系列与价格快速挑款 · 上新实时同步</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-ghost-light btn-sm" id="btnShare">分享 / 二维码</button>
+        <a class="btn btn-ghost-light btn-sm" href="admin.html">管理后台</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="filters" aria-label="筛选条件">
+      <div class="filter-row">
+        <div class="filter-label">产品系列</div>
+        <div class="filter-content" id="seriesFilters"></div>
+      </div>
+      <div class="filter-row">
+        <div class="filter-label">价格区间</div>
+        <div class="filter-content" id="priceFilters"></div>
+      </div>
+    </section>
+
+    <div class="result-bar">
+      <div class="result-count" id="resultCount">加载中…</div>
+      <div class="result-actions">
+        <button class="btn btn-sm" id="btnCopyLink">复制筛选链接</button>
+        <button class="btn btn-sm" id="btnRefresh">刷新数据</button>
+      </div>
+    </div>
+
+    <section class="grid" id="productGrid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    数据来自 <strong>products.json</strong> · <a href="admin.html">管理员入口</a> · <a href="操作说明.md">上架流程说明</a>
+  </footer>
+
+  <div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <div class="modal">
+      <h3 id="shareTitle">扫码查看当前筛选结果</h3>
+      <p class="sub">二维码已包含当前系列与价格筛选条件</p>
+      <div class="qr-box" id="qrBox"></div>
+      <div class="share-url" id="shareUrl"></div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="btnModalCopy">复制链接</button>
+        <button class="btn" id="btnQrDownload">下载二维码</button>
+      </div>
+      <button class="modal-close" id="btnModalClose">关闭</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="assets/vendor/qrcode.js"></script>
+  <script src="assets/catalog.js"></script>
+</body>
+</html>
