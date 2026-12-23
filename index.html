@@ -66,6 +66,21 @@
     </div>
   </div>
 
+  <div class="modal-mask lightbox-mask" id="lightbox" role="dialog" aria-modal="true" aria-label="产品大图查看">
+    <div class="lightbox-inner">
+      <div class="lightbox-head">
+        <span class="lightbox-title" id="lbTitle"></span>
+        <span class="lightbox-count" id="lbCount"></span>
+        <button class="lightbox-close" id="lbClose" aria-label="关闭">✕</button>
+      </div>
+      <div class="lightbox-stage">
+        <button class="lightbox-nav prev" id="lbPrev" aria-label="上一张">‹</button>
+        <img id="lbImg" alt="产品大图">
+        <button class="lightbox-nav next" id="lbNext" aria-label="下一张">›</button>
+      </div>
+    </div>
+  </div>
+
   <div class="toast" id="toast" role="status"></div>
 
   <script src="assets/vendor/qrcode.js"></script>

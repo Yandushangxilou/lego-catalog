@@ -28,9 +28,17 @@
     toast: document.getElementById('toast'),
     shareModal: document.getElementById('shareModal'),
     qrBox: document.getElementById('qrBox'),
-    shareUrl: document.getElementById('shareUrl')
+    shareUrl: document.getElementById('shareUrl'),
+    lightbox: document.getElementById('lightbox'),
+    lbImg: document.getElementById('lbImg'),
+    lbTitle: document.getElementById('lbTitle'),
+    lbCount: document.getElementById('lbCount'),
+    lbPrev: document.getElementById('lbPrev'),
+    lbNext: document.getElementById('lbNext'),
+    lbClose: document.getElementById('lbClose')
   };
 
+  const viewer = { photos: [], index: 0 };
   let toastTimer = null;
   function toast(msg, isError) {
     el.toast.textContent = msg;
@@ -225,17 +233,20 @@
     list.forEach(p => {
       const card = document.createElement('article');
       card.className = 'card';
+      const photos = [p.image].concat(Array.isArray(p.gallery) ? p.gallery : []).filter(Boolean).map(resolveImage);
 
       const media = document.createElement('div');
       media.className = 'card-media';
+      media.title = photos.length > 1 ? '点击查看全部 ' + photos.length + ' 张图片' : '点击查看大图';
       const img = document.createElement('img');
       img.loading = 'lazy';
       img.alt = p.name || '产品图片';
-      img.src = resolveImage(p.image);
+      img.src = photos[0] || FALLBACK_IMG;
       img.addEventListener('error', () => {
         if (img.src !== FALLBACK_IMG) { img.src = FALLBACK_IMG; img.classList.add('fallback'); }
       });
       media.appendChild(img);
+      if (photos.length) media.addEventListener('click', () => openLightbox(photos, 0, p.name || ''));
       if (p.series) {
         const badge = document.createElement('span');
         badge.className = 'card-series';
@@ -271,6 +282,14 @@
         desc.className = 'card-desc';
         desc.textContent = p.description;
         body.appendChild(desc);
+      }
+      if (photos.length > 1) {
+        const more = document.createElement('button');
+        more.type = 'button';
+        more.className = 'card-more';
+        more.textContent = '查看全部 ' + photos.length + ' 张图片 ›';
+        more.addEventListener('click', () => openLightbox(photos, 0, p.name || ''));
+        body.appendChild(more);
       }
       card.appendChild(body);
       el.grid.appendChild(card);
@@ -366,6 +385,48 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     toast('二维码已下载');
   }
+
+  function renderLightbox() {
+    const total = viewer.photos.length;
+    el.lbImg.src = viewer.photos[viewer.index] || FALLBACK_IMG;
+    el.lbImg.alt = (viewer.title || '产品图片') + ' 第 ' + (viewer.index + 1) + ' 张';
+    el.lbTitle.textContent = viewer.title || '产品图片';
+    el.lbCount.textContent = total > 1 ? (viewer.index + 1) + ' / ' + total : '';
+    el.lbPrev.hidden = total < 2;
+    el.lbNext.hidden = total < 2;
+  }
+
+  function openLightbox(photos, index, title) {
+    viewer.photos = photos;
+    viewer.index = index || 0;
+    viewer.title = title || '';
+    renderLightbox();
+    el.lightbox.classList.add('open');
+  }
+
+  function closeLightbox() {
+    el.lightbox.classList.remove('open');
+    viewer.photos = [];
+  }
+
+  function stepLightbox(delta) {
+    if (viewer.photos.length < 2) return;
+    viewer.index = (viewer.index + delta + viewer.photos.length) % viewer.photos.length;
+    renderLightbox();
+  }
+
+  el.lbPrev.addEventListener('click', () => stepLightbox(-1));
+  el.lbNext.addEventListener('click', () => stepLightbox(1));
+  el.lbClose.addEventListener('click', closeLightbox);
+  el.lightbox.addEventListener('click', e => {
+    if (e.target === el.lightbox || e.target === el.lbImg) closeLightbox();
+  });
+  document.addEventListener('keydown', e => {
+    if (!el.lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowLeft') stepLightbox(-1);
+    else if (e.key === 'ArrowRight') stepLightbox(1);
+  });
 
   document.getElementById('btnShare').addEventListener('click', openShareModal);
   document.getElementById('btnCopyLink').addEventListener('click', async () => {

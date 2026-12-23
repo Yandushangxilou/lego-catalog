@@ -21,7 +21,7 @@
     "id": "p-20261223-003",
     "image": "images/technic-20261223-003.svg",
     "name": "机械组 越野拉力赛车",
-    "series": "机械组",
+    "series": "Technic",
     "price": 899,
     "releaseDate": "2026-12-01",
     "description": "四轮独立悬挂与活塞发动机联动，拼搭体验硬核"
@@ -70,5 +70,17 @@
     "price": 1699,
     "releaseDate": "2026-12-18",
     "description": "可投币旋钮与可更换游戏卡带，成人收藏向"
+  },
+  {
+    "id": "p-20261223-009",
+    "image": "images/technic-20261223-009.jpg",
+    "gallery": [
+      "images/technic-20261223-009-2.jpg",
+      "images/technic-20261223-009-3.jpg"
+    ],
+    "name": "42248 Ferrari F80 超级跑车",
+    "series": "Technic",
+    "price": 2099,
+    "description": "编号 42248，2689 颗粒，18+；可开合蝴蝶门，含内饰细节与真车对比展示"
   }
 ]

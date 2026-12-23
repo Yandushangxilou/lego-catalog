@@ -5,7 +5,7 @@
   const CFG_KEY = 'lego_catalog_github_cfg';
   const PALETTE = ['#D01012', '#F57C00', '#0055BF', '#237841', '#7B1FA2', '#00838F', '#C2185B', '#5D4037', '#3949AB'];
   const PINYIN = {
-    '城市': 'city', '机械组': 'technic', '太空': 'space', '创意百变': 'creator',
+    '城市': 'city', '机械组': 'technic', 'Technic': 'technic', '太空': 'space', '创意百变': 'creator',
     '幻影忍者': 'ninjago', '得宝': 'duplo', 'Icons': 'icons', '哈利波特': 'harrypotter',
     '星球大战': 'starwars', '迪士尼': 'disney', '建筑': 'architecture'
   };
@@ -19,7 +19,7 @@
   const els = {
     form: $('productForm'), formTitle: $('formTitle'), formStatus: $('formStatus'),
     fId: $('fId'), fName: $('fName'), fSeries: $('fSeries'), fPrice: $('fPrice'),
-    fImage: $('fImage'), fImageFile: $('fImageFile'), imageFileHint: $('imageFileHint'),
+    fImage: $('fImage'), fGallery: $('fGallery'), fImageFile: $('fImageFile'), imageFileHint: $('imageFileHint'),
     fReleaseDate: $('fReleaseDate'), fDescription: $('fDescription'),
     seriesList: $('seriesList'), btnCancelEdit: $('btnCancelEdit'),
     tableBody: $('adminTableBody'), stats: $('stats'), searchInput: $('searchInput'),
@@ -153,6 +153,13 @@
       const tdName = document.createElement('td');
       tdName.textContent = p.name || '未命名';
       tdName.style.fontWeight = '600';
+      const photoCount = 1 + (Array.isArray(p.gallery) ? p.gallery.filter(Boolean).length : 0);
+      if (photoCount > 1) {
+        const hint = document.createElement('span');
+        hint.textContent = ' · ' + photoCount + ' 图';
+        hint.style.cssText = 'font-size:11px;font-weight:600;color:#6B7280';
+        tdName.appendChild(hint);
+      }
       tr.appendChild(tdName);
 
       const tdSeries = document.createElement('td');
@@ -217,6 +224,7 @@
     els.fSeries.value = p.series || '';
     els.fPrice.value = p.price === undefined ? '' : p.price;
     els.fImage.value = p.image || '';
+    els.fGallery.value = Array.isArray(p.gallery) ? p.gallery.join(', ') : '';
     els.fReleaseDate.value = p.releaseDate || '';
     els.fDescription.value = p.description || '';
     els.formTitle.textContent = '编辑产品';
@@ -254,6 +262,8 @@
     };
     if (!record.releaseDate) delete record.releaseDate;
     if (!record.description) delete record.description;
+    const gallery = els.fGallery.value.split(',').map(s => s.trim()).filter(Boolean);
+    if (gallery.length) record.gallery = gallery;
 
     if (editingId) {
       const idx = products.findIndex(x => x.id === editingId);
