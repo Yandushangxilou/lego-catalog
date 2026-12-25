@@ -70,5 +70,18 @@
     "series": "Botanicals",
     "price": 449,
     "description": "编号 11515，633 颗粒，18+；5 朵芍药含半开花苞与白色小花点缀，高约 38 cm，不含花瓶"
+  },
+  {
+    "id": "p-20261225-015",
+    "image": "images/speedchampions-20261225-015.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-015-2.jpg",
+      "images/speedchampions-20261225-015-3.jpg"
+    ],
+    "name": "77268 红牛 RB22 F1® 赛车",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77268，203 颗粒，18+；Oracle Red Bull Racing 涂装，含 Max Verstappen 与 Isack Hadjar 两人仔及两顶可换头盔"
   }
 ]
