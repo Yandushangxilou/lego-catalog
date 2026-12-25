@@ -213,5 +213,44 @@
     "price": 229,
     "releaseDate": "2027-03-01",
     "description": "编号 77276，215 颗粒，10+；Audi Revolut 银红涂装，含 Gabriel Bortoleto（5）与 Nico Hülkenberg（27）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-026",
+    "image": "images/editions-20261225-026.jpg",
+    "gallery": [
+      "images/editions-20261225-026-2.jpg",
+      "images/editions-20261225-026-3.jpg"
+    ],
+    "name": "43057 2027年F1®大奖赛赛程",
+    "series": "Editions",
+    "price": 699,
+    "releaseDate": "2027-01-01",
+    "description": "编号 43057，1006 颗粒，10+；F1 Race Week Calendar 2027 赛历摆件，24 站比赛对应 24 个可拼搭场景，附奖杯底座"
+  },
+  {
+    "id": "p-20261225-027",
+    "image": "images/editions-20261225-027.jpg",
+    "gallery": [
+      "images/editions-20261225-027-2.jpg",
+      "images/editions-20261225-027-3.jpg"
+    ],
+    "name": "43059 凯迪拉克 MAC-26 F1® 赛车",
+    "series": "Editions",
+    "price": 699,
+    "releaseDate": "2027-03-01",
+    "description": "编号 43059，712 颗粒，14+；Cadillac Formula 1 Team 黑白 TWG 涂装的大比例收藏版 F1 赛车"
+  },
+  {
+    "id": "p-20261225-028",
+    "image": "images/editions-20261225-028.jpg",
+    "gallery": [
+      "images/editions-20261225-028-2.jpg",
+      "images/editions-20261225-028-3.jpg"
+    ],
+    "name": "43058 法拉利 SF-26 F1® 赛车",
+    "series": "Editions",
+    "price": 699,
+    "releaseDate": "2027-03-01",
+    "description": "编号 43058，740 颗粒，14+；Scuderia Ferrari HP 44 号涂装的大比例收藏版 F1 赛车，车长约 37 cm"
   }
 ]
