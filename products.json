@@ -83,5 +83,18 @@
     "price": 229,
     "releaseDate": "2027-03-01",
     "description": "编号 77268，203 颗粒，18+；Oracle Red Bull Racing 涂装，含 Max Verstappen 与 Isack Hadjar 两人仔及两顶可换头盔"
+  },
+  {
+    "id": "p-20261225-016",
+    "image": "images/speedchampions-20261225-016.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-016-2.jpg",
+      "images/speedchampions-20261225-016-3.jpg"
+    ],
+    "name": "77277 Cadillac MAC-26 F1® Race Car",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77277，212 颗粒，10+；Cadillac Formula 1 Team 黑白涂装，含 Valtteri Bottas（77）与 Sergio Pérez（11）两人仔及两顶头盔"
   }
 ]
