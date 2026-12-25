@@ -135,5 +135,57 @@
     "price": 229,
     "releaseDate": "2027-03-01",
     "description": "编号 77269，198 颗粒，10+；McLaren Mastercard 橙黑涂装，含 Lando Norris（1）与 Oscar Piastri（81）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-020",
+    "image": "images/speedchampions-20261225-020.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-020-2.jpg",
+      "images/speedchampions-20261225-020-3.jpg"
+    ],
+    "name": "77271 阿斯顿·马丁沙特阿美车队 AMR26 F1® 赛车",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77271，199 颗粒，10+；Aston Martin Aramco 绿色涂装，含 Fernando Alonso（14）与 Lance Stroll（18）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-021",
+    "image": "images/speedchampions-20261225-021.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-021-2.jpg",
+      "images/speedchampions-20261225-021-3.jpg"
+    ],
+    "name": "77272 威廉斯车队 FW48 F1® 赛车",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77272，231 颗粒，10+；Atlassian Williams 蓝白涂装，含 Alexander Albon（23）与 Carlos Sainz（55）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-022",
+    "image": "images/speedchampions-20261225-022.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-022-2.jpg",
+      "images/speedchampions-20261225-022-3.jpg"
+    ],
+    "name": "77273 Visa Cash App RB 车队 VCARB 03 F1® 赛车",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77273，206 颗粒，18+；Visa Cash App RB 蓝白黄涂装，含 Liam Lawson（30）与 Arvid Lindblad（41）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-023",
+    "image": "images/speedchampions-20261225-023.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-023-2.jpg",
+      "images/speedchampions-20261225-023-3.jpg"
+    ],
+    "name": "77274 BWT Alpine A526 F1® 赛车",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77274，212 颗粒，10+；BWT Alpine 粉蓝涂装，含 Franco Colapinto（43）与 Pierre Gasly（10）两人仔及两顶头盔"
   }
 ]
