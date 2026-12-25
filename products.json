@@ -187,5 +187,31 @@
     "price": 229,
     "releaseDate": "2027-03-01",
     "description": "编号 77274，212 颗粒，10+；BWT Alpine 粉蓝涂装，含 Franco Colapinto（43）与 Pierre Gasly（10）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-024",
+    "image": "images/speedchampions-20261225-024.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-024-2.jpg",
+      "images/speedchampions-20261225-024-3.jpg"
+    ],
+    "name": "77275 TGR 哈斯 VF-26 F1® 赛车",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77275，209 颗粒，10+；TGR Haas 红白黑涂装，含 Oliver Bearman（87）与 Esteban Ocon（31）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-025",
+    "image": "images/speedchampions-20261225-025.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-025-2.jpg",
+      "images/speedchampions-20261225-025-3.jpg"
+    ],
+    "name": "77276 奥迪 Revolut R26 F1® 赛车",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77276，215 颗粒，10+；Audi Revolut 银红涂装，含 Gabriel Bortoleto（5）与 Nico Hülkenberg（27）两人仔及两顶头盔"
   }
 ]
