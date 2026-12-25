@@ -96,5 +96,44 @@
     "price": 229,
     "releaseDate": "2027-03-01",
     "description": "编号 77277，212 颗粒，10+；Cadillac Formula 1 Team 黑白涂装，含 Valtteri Bottas（77）与 Sergio Pérez（11）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-017",
+    "image": "images/speedchampions-20261225-017.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-017-2.jpg",
+      "images/speedchampions-20261225-017-3.jpg"
+    ],
+    "name": "77267 Ferrari SF-26 F1® Race Car",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77267，230 颗粒，10+；Scuderia Ferrari HP 红白涂装，含 Lewis Hamilton（44）与 Charles Leclerc（16）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-018",
+    "image": "images/speedchampions-20261225-018.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-018-2.jpg",
+      "images/speedchampions-20261225-018-3.jpg"
+    ],
+    "name": "77270 Mercedes-AMG PETRONAS W17 F1® Race Car",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77270，216 颗粒，10+；Mercedes-AMG PETRONAS 黑绿涂装，含 Kimi Antonelli（12）与 George Russell（63）两人仔及两顶头盔"
+  },
+  {
+    "id": "p-20261225-019",
+    "image": "images/speedchampions-20261225-019.jpg",
+    "gallery": [
+      "images/speedchampions-20261225-019-2.jpg",
+      "images/speedchampions-20261225-019-3.jpg"
+    ],
+    "name": "77269 迈凯伦万事达卡 MCL40 F1® 赛车",
+    "series": "Speed Champions",
+    "price": 229,
+    "releaseDate": "2027-03-01",
+    "description": "编号 77269，198 颗粒，10+；McLaren Mastercard 橙黑涂装，含 Lando Norris（1）与 Oscar Piastri（81）两人仔及两顶头盔"
   }
 ]
