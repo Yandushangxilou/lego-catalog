@@ -258,5 +258,187 @@
     "price": 699,
     "releaseDate": "2027-03-01",
     "description": "编号 43058，740 颗粒，14+；Scuderia Ferrari HP 44 号涂装的大比例收藏版 F1 赛车，车长约 37 cm"
+  },
+  {
+    "id": "p-20261226-029",
+    "image": "images/superheroes-20261226-029.jpg",
+    "gallery": [
+      "images/superheroes-20261226-029-2.jpg",
+      "images/superheroes-20261226-029-3.jpg"
+    ],
+    "name": "67023 漫威争锋：陆行鲨杰夫",
+    "series": "Super Heroes",
+    "price": 399,
+    "releaseDate": "2027-01-01",
+    "description": "编号 67023，495 颗粒，12+；陆行鲨杰夫可动造型，配 Jeff 名牌"
+  },
+  {
+    "id": "p-20261226-030",
+    "image": "images/superheroes-20261226-030.jpg",
+    "gallery": [
+      "images/superheroes-20261226-030-2.jpg",
+      "images/superheroes-20261226-030-3.jpg"
+    ],
+    "name": "67022 蜘蛛侠3标志：2合1",
+    "series": "Super Heroes",
+    "price": 429,
+    "releaseDate": "2027-01-01",
+    "description": "编号 67022，480 颗粒，12+；蜘蛛标志与机械蛛腿 2 合 1 展示"
+  },
+  {
+    "id": "p-20261226-031",
+    "image": "images/superheroes-20261226-031.jpg",
+    "gallery": [
+      "images/superheroes-20261226-031-2.jpg",
+      "images/superheroes-20261226-031-3.jpg"
+    ],
+    "name": "67006 漫威天际线",
+    "series": "Super Heroes",
+    "price": 799,
+    "releaseDate": "2027-01-01",
+    "description": "编号 67006，1261 颗粒，18+；集结号日报大楼、复仇者大厦等纽约地标"
+  },
+  {
+    "id": "p-20261226-032",
+    "image": "images/superheroes-20261226-032.jpg",
+    "gallery": [
+      "images/superheroes-20261226-032-2.jpg",
+      "images/superheroes-20261226-032-3.jpg"
+    ],
+    "name": "67005 漫威假如至尊奇异博士",
+    "series": "Super Heroes",
+    "price": 799,
+    "releaseDate": "2027-01-01",
+    "description": "编号 67005，814 颗粒，9+；至尊奇异博士街景建筑与多款人仔"
+  },
+  {
+    "id": "p-20261226-033",
+    "image": "images/superheroes-20261226-033.jpg",
+    "gallery": [
+      "images/superheroes-20261226-033-2.jpg",
+      "images/superheroes-20261226-033-3.jpg"
+    ],
+    "name": "67004 决战名场面:蜘蛛侠对战绿魔",
+    "series": "Super Heroes",
+    "price": 229,
+    "releaseDate": "2027-01-01",
+    "description": "编号 67004，240 颗粒，9+；吊车与缆索场景，含蜘蛛侠、绿魔等 4 款人仔"
+  },
+  {
+    "id": "p-20261226-034",
+    "image": "images/superheroes-20261226-034.jpg",
+    "gallery": [
+      "images/superheroes-20261226-034-2.jpg",
+      "images/superheroes-20261226-034-3.jpg"
+    ],
+    "name": "67012 《艺术生活》封面小丑挂画",
+    "series": "Super Heroes",
+    "price": 1299,
+    "releaseDate": "2027-01-01",
+    "description": "编号 67012，1859 颗粒，18+；小丑马赛克立体挂画，可壁挂展示"
+  },
+  {
+    "id": "p-20261226-035",
+    "image": "images/superheroes-20261226-035.jpg",
+    "gallery": [
+      "images/superheroes-20261226-035-2.jpg",
+      "images/superheroes-20261226-035-3.jpg"
+    ],
+    "name": "67008 《蝙蝠侠归来》蝙蝠战车",
+    "series": "Super Heroes",
+    "price": 449,
+    "releaseDate": "2027-01-01",
+    "description": "编号 67008，672 颗粒，9+；经典蝙蝠战车配鸭子道具与蝙蝠侠、VF 人仔"
+  },
+  {
+    "id": "p-20261226-036",
+    "image": "images/superheroes-20261226-036.jpg",
+    "gallery": [
+      "images/superheroes-20261226-036-2.jpg",
+      "images/superheroes-20261226-036-3.jpg"
+    ],
+    "name": "67009 《阿卡姆蝙蝠侠》蝙蝠战车",
+    "series": "Super Heroes",
+    "price": 229,
+    "releaseDate": "2027-01-01",
+    "description": "编号 67009，317 颗粒，9+；阿卡姆版蝙蝠战车，配蝙蝠侠人仔"
+  },
+  {
+    "id": "p-20261226-037",
+    "image": "images/starwars-20261226-037.jpg",
+    "gallery": [
+      "images/starwars-20261226-037-2.jpg",
+      "images/starwars-20261226-037-3.jpg"
+    ],
+    "name": "75482 放大版卢克·天行者小人仔",
+    "series": "Star Wars",
+    "price": 799,
+    "releaseDate": "2027-01-01",
+    "description": "编号 75482，981 颗粒，10+；放大版义军飞行员卢克·天行者，带爆能枪与展示细节"
+  },
+  {
+    "id": "p-20261226-038",
+    "image": "images/starwars-20261226-038.jpg",
+    "gallery": [
+      "images/starwars-20261226-038-2.jpg",
+      "images/starwars-20261226-038-3.jpg"
+    ],
+    "name": "75466 达斯·维达 2 合 1 墙饰",
+    "series": "Star Wars",
+    "price": 549,
+    "releaseDate": "2027-01-01",
+    "description": "编号 75466，628 颗粒，18+；达斯·维达头盔与十字光剑 2 合 1 壁挂墙饰"
+  },
+  {
+    "id": "p-20261226-039",
+    "image": "images/ninjago-20261226-039.jpg",
+    "gallery": [
+      "images/ninjago-20261226-039-2.jpg",
+      "images/ninjago-20261226-039-3.jpg"
+    ],
+    "name": "71888 伊沃忍者道场",
+    "series": "Ninjago",
+    "price": 2199,
+    "releaseDate": "2027-01-01",
+    "description": "编号 71888，2858 颗粒，14+；多层日式道场建筑，含忍者人仔与飞龙"
+  },
+  {
+    "id": "p-20261226-040",
+    "image": "images/harrypotter-20261226-040.jpg",
+    "gallery": [
+      "images/harrypotter-20261226-040-2.jpg",
+      "images/harrypotter-20261226-040-3.jpg"
+    ],
+    "name": "76487 霍格沃茨特快列车与 93/4站台",
+    "series": "Harry Potter",
+    "price": 799,
+    "releaseDate": "2027-01-01",
+    "description": "编号 76487，771 颗粒，9+；5972 特快蒸汽机车、9¾ 站台与 6 款人仔"
+  },
+  {
+    "id": "p-20261226-041",
+    "image": "images/harrypotter-20261226-041.jpg",
+    "gallery": [
+      "images/harrypotter-20261226-041-2.jpg",
+      "images/harrypotter-20261226-041-3.jpg"
+    ],
+    "name": "76482 格兰芬多公共休息室",
+    "series": "Harry Potter",
+    "price": 699,
+    "releaseDate": "2027-01-01",
+    "description": "编号 76482，738 颗粒，9+；格兰芬多公共休息室，含壁炉、肖像与多款人仔"
+  },
+  {
+    "id": "p-20261226-042",
+    "image": "images/harrypotter-20261226-042.jpg",
+    "gallery": [
+      "images/harrypotter-20261226-042-2.jpg",
+      "images/harrypotter-20261226-042-3.jpg"
+    ],
+    "name": "76481 女贞路",
+    "series": "Harry Potter",
+    "price": 449,
+    "releaseDate": "2027-01-01",
+    "description": "编号 76481，545 颗粒，8+；女贞路 4 号、红色小汽车与 5 款人仔"
   }
 ]
