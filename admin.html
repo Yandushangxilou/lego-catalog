@@ -3,54 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#014d55">
-  <title>乐高新品图册 · 管理后台</title>
+  <meta name="theme-color" content="#1E293B">
+  <title>乐高上新情报局 · 管理后台</title>
   <link rel="stylesheet" href="assets/styles.css">
   <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 </head>
 <body>
   <header class="topbar admin-head">
     <div class="topbar-inner">
-      <nav class="rd-nav nav-left" aria-label="后台导航左侧">
-        <a class="nav-link" href="index.html">CATALOG</a>
-        <a class="nav-link" href="#productForm">PRODUCTS</a>
-        <a class="nav-link" href="#syncDetails">SYNC</a>
-      </nav>
-      <a class="crest" href="index.html" aria-label="返回乐高新品图册首页">
-        <svg viewBox="0 0 220 220" role="img" aria-label="乐高新品图册徽章">
-          <defs>
-            <path id="crestTop" d="M 32 110 A 78 78 0 0 1 188 110"/>
-            <path id="crestBottom" d="M 32 110 A 78 78 0 0 0 188 110"/>
-          </defs>
-          <circle cx="110" cy="110" r="104" fill="none" stroke="#014d55" stroke-width="1.2"/>
-          <circle cx="110" cy="110" r="99" fill="none" stroke="#014d55" stroke-width="0.6"/>
-          <circle cx="110" cy="110" r="64" fill="none" stroke="#cfdbd5" stroke-width="1"/>
-          <text class="crest-arc"><textPath href="#crestTop" startOffset="50%" text-anchor="middle">LEGO NEW ARRIVALS</textPath></text>
-          <text class="crest-arc"><textPath href="#crestBottom" startOffset="50%" text-anchor="middle">NEW CATALOG · 2027</textPath></text>
-          <line x1="20" y1="110" x2="44" y2="110" stroke="#014d55" stroke-width="1"/>
-          <line x1="176" y1="110" x2="200" y2="110" stroke="#014d55" stroke-width="1"/>
-          <text class="crest-year" x="32" y="105" text-anchor="middle">ESTD</text>
-          <text class="crest-year" x="188" y="105" text-anchor="middle">2026</text>
-          <g fill="none" stroke="#014d55" stroke-width="2" stroke-linejoin="round">
-            <rect x="84" y="100" width="52" height="28" rx="1.5"/>
-            <rect x="88" y="90" width="12" height="10" rx="1.5"/>
-            <rect x="104" y="90" width="12" height="10" rx="1.5"/>
-            <rect x="120" y="90" width="12" height="10" rx="1.5"/>
-            <line x1="100" y1="100" x2="100" y2="128"/>
-            <line x1="120" y1="100" x2="120" y2="128"/>
-          </g>
-        </svg>
-      </a>
-      <nav class="rd-nav nav-right" aria-label="后台导航右侧">
-        <a class="nav-link active" href="admin.html">ADMIN</a>
-        <a class="nav-link" href="操作说明.md">GUIDE</a>
-        <a class="nav-link" href="products.json">DATA</a>
-      </nav>
-    </div>
-    <div class="admin-intro">
-      <p class="hero-eyebrow">ADMIN PANEL · CONTENT MANAGEMENT</p>
-      <h1>管理后台</h1>
-      <p>维护 products.json · 添加、编辑、删除产品并一键同步线上图册</p>
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><img src="assets/brand-logo.png" alt=""></div>
+        <div>
+          <h1>管理后台</h1>
+          <p>维护 products.json · 一键同步到乐高上新情报局</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-ghost-light btn-sm" href="index.html">查看情报局前台</a>
+        <a class="btn btn-ghost-light btn-sm" href="操作说明.md">操作说明</a>
+      </div>
     </div>
   </header>
 
@@ -167,13 +138,7 @@
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="footer-inner">
-      <p class="footer-brand">LEGO NEW ARRIVALS <span>·</span> ESTD 2026</p>
-      <div class="footer-rule"></div>
-      <p class="footer-links">所有产品数据统一保存在 <strong>products.json</strong><a href="index.html">返回图册</a></p>
-    </div>
-  </footer>
+  <footer class="footer">所有产品数据统一保存在 <strong>products.json</strong> · <a href="index.html">返回情报局</a></footer>
   <div class="toast" id="toast" role="status"></div>
 
   <script src="assets/admin.js"></script>
