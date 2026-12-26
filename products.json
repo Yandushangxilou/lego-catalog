@@ -440,5 +440,44 @@
     "price": 449,
     "releaseDate": "2027-01-01",
     "description": "编号 76481，545 颗粒，8+；女贞路 4 号、红色小汽车与 5 款人仔"
+  },
+  {
+    "id": "p-20261226-043",
+    "image": "images/superheroes-20261226-043.jpg",
+    "gallery": [
+      "images/superheroes-20261226-043-2.jpg",
+      "images/superheroes-20261226-043-3.jpg"
+    ],
+    "name": "67021 毁灭博士收藏版",
+    "series": "Super Heroes",
+    "price": 1199,
+    "releaseDate": "2027-03-01",
+    "description": "编号 67021，1421 颗粒，18+；毁灭博士收藏版雕像，含绿色能量特效与迷你人仔"
+  },
+  {
+    "id": "p-20261226-044",
+    "image": "images/technic-20261226-044.jpg",
+    "gallery": [
+      "images/technic-20261226-044-2.jpg",
+      "images/technic-20261226-044-3.jpg"
+    ],
+    "name": "42250 BMW M 1000 RR Motorcycle",
+    "series": "Technic",
+    "price": 629,
+    "releaseDate": "2027-03-01",
+    "description": "编号 42250，675 颗粒，10+；宝马 M 1000 RR 摩托，BMW M 蓝红涂装与可动前叉"
+  },
+  {
+    "id": "p-20261226-045",
+    "image": "images/ninjago-20261226-045.jpg",
+    "gallery": [
+      "images/ninjago-20261226-045-2.jpg",
+      "images/ninjago-20261226-045-3.jpg"
+    ],
+    "name": "71887 鬼怪恶魔机甲",
+    "series": "Ninjago",
+    "price": 999,
+    "releaseDate": "2027-03-01",
+    "description": "编号 71887，1530 颗粒，12+；鬼怪恶魔机甲，配武器架与 2 款忍者人仔"
   }
 ]
