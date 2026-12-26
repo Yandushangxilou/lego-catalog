@@ -3,7 +3,7 @@
 
   const DATA_URL = 'products.json';
   const CFG_KEY = 'lego_catalog_github_cfg';
-  const PALETTE = ['#D01012', '#F57C00', '#0055BF', '#237841', '#7B1FA2', '#00838F', '#C2185B', '#5D4037', '#3949AB'];
+  const PALETTE = ['#014d55', '#236a70', '#3d7d7a', '#5a8d84', '#1b5f68', '#2f7778', '#426b63', '#0d5b62', '#668c80'];
   const PINYIN = {
     '城市': 'city', '机械组': 'technic', 'Technic': 'technic', '太空': 'space', '创意百变': 'creator',
     '幻影忍者': 'ninjago', '得宝': 'duplo', 'Icons': 'icons', 'ART': 'art', 'Botanicals': 'botanicals', 'Speed Champions': 'speedchampions', 'Editions': 'editions', '哈利波特': 'harrypotter',
@@ -21,7 +21,7 @@
     fId: $('fId'), fName: $('fName'), fSeries: $('fSeries'), fPrice: $('fPrice'),
     fImage: $('fImage'), fGallery: $('fGallery'), fImageFile: $('fImageFile'), imageFileHint: $('imageFileHint'),
     fReleaseDate: $('fReleaseDate'), fDescription: $('fDescription'),
-    seriesList: $('seriesList'), btnCancelEdit: $('btnCancelEdit'),
+    seriesList: $('seriesList'), btnCancelEdit: $('btnCancelEdit'), btnResetForm: $('btnResetForm'),
     tableBody: $('adminTableBody'), stats: $('stats'), searchInput: $('searchInput'),
     publishStatus: $('publishStatus'), syncStatus: $('syncStatus'),
     cfgOwner: $('cfgOwner'), cfgRepo: $('cfgRepo'), cfgBranch: $('cfgBranch'), cfgToken: $('cfgToken'),
