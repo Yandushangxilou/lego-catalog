@@ -8,7 +8,7 @@
     { id: '500-1000', label: '¥500–1000', min: 500, max: 1000 },
     { id: '1000+', label: '¥1000+', min: 1000, max: null }
   ];
-  const PALETTE = ['#D01012', '#F57C00', '#0055BF', '#237841', '#7B1FA2', '#00838F', '#C2185B', '#5D4037', '#3949AB'];
+  const PALETTE = ['#014d55', '#236a70', '#3d7d7a', '#5a8d84', '#1b5f68', '#2f7778', '#426b63', '#0d5b62', '#668c80'];
   const FALLBACK_IMG = 'data:image/svg+xml,' + encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#EEF1F5"/><g fill="#D4DBE4"><rect x="150" y="115" width="100" height="70" rx="8"/><circle cx="172" cy="110" r="9"/><circle cx="228" cy="110" r="9"/></g></svg>'
   );
@@ -320,6 +320,10 @@
       const raw = await resp.json();
       const products = Array.isArray(raw) ? raw : (Array.isArray(raw.products) ? raw.products : []);
       state.products = products.filter(p => p && typeof p === 'object');
+      const statProducts = document.getElementById('statProducts');
+      const statSeries = document.getElementById('statSeries');
+      if (statProducts) statProducts.textContent = String(state.products.length);
+      if (statSeries) statSeries.textContent = String(new Set(state.products.map(p => p.series).filter(Boolean)).size);
       renderFilters();
       const list = getFiltered();
       renderSummary(list.length, state.products);
@@ -429,6 +433,8 @@
   });
 
   document.getElementById('btnShare').addEventListener('click', openShareModal);
+  const btnHeroShare = document.getElementById('btnHeroShare');
+  if (btnHeroShare) btnHeroShare.addEventListener('click', openShareModal);
   document.getElementById('btnCopyLink').addEventListener('click', async () => {
     const ok = await copyText(window.location.href);
     toast(ok ? '筛选链接已复制' : '复制失败，请手动复制地址栏链接', !ok);
